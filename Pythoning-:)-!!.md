@@ -1,0 +1,1 @@
+[python generators](https://www.pythoncentral.io/python-generators-and-yield-keyword/)
